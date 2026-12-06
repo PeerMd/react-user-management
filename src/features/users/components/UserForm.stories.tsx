@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { fn, expect, userEvent, within } from "storybook/test";
+import { fn, expect, userEvent } from "storybook/test";
 import UserForm from "./UserForm";
 
 const meta = {
